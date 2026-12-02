@@ -15,7 +15,8 @@ esp32:
   board: esp32-c3-devkitm-1
   framework:
     type: esp-idf
-
+    advanced:
+      flash_chip: generic
 # Enable logging
 # https://esphome.io/components/logger.html
 logger:
