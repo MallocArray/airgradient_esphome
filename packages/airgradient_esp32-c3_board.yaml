@@ -1,5 +1,5 @@
 substitutions:
-  config_version: 5.3.6
+  config_version: 5.3.8
 
 esphome:
   name: "${name}"
@@ -17,6 +17,7 @@ esp32:
     type: esp-idf
     advanced:
       flash_chip: generic
+
 # Enable logging
 # https://esphome.io/components/logger.html
 logger:
