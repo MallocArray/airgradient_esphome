@@ -6,12 +6,12 @@ substitutions:
 sensor:
   - platform: sgp4x
     # SGP41 https://esphome.io/components/sensor/sgp4x.html
-    voc:
+    voc_index:
       name: "VOC Index"
       id: voc
       algorithm_tuning:
         learning_time_offset_hours: $voc_learning_time_offset_hours
-    nox:
+    nox_index:
       name: "NOx Index"
       id: nox
       algorithm_tuning:

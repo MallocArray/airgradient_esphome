@@ -64,6 +64,12 @@ Many added features can be found in HomeAssistant by going to Settings>Devices a
   - Long press (More than 1 second, less than 5) - Trigger manual CO2 calibration
 - Leverage automation in HomeAssistant to turn on the "Blank" page to effectively disable the display output.  Could also turn off the LED strip or set Brightness to 0 to eliminate output while still collecting sensor data
 
+## Shoutout to luukvisser
+
+[github.com/luukvisser/airgradient_esphome](https://github.com/luukvisser/airgradient_esphome)
+
+This user has taken this repo's foundation to the next level by enhancing many of the features to be even more compliant with the "Made for ESPHome" program and supports even more configuration options from the various interfaces.  Check it out!
+
 ## Support me
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O31C8PHG)

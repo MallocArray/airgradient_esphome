@@ -1,5 +1,5 @@
 substitutions:
-  config_version: 5.3.6
+  config_version: 5.3.8
 
 esphome:
   name: "${name}"

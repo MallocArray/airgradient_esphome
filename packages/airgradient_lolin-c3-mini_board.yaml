@@ -2,7 +2,7 @@
 # D1 Mini esp8266 board with a Lolin C3 Mini esp32 board
 
 substitutions:
-  config_version: 5.3.6
+  config_version: 5.3.8
 
 esphome:
   name: "${name}"
@@ -19,6 +19,8 @@ esp32:
   variant: esp32c3
   framework:
     type: esp-idf
+    advanced:
+      flash_chip: generic
 
 # Enable logging
 # https://esphome.io/components/logger.html
