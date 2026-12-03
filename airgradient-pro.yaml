@@ -9,9 +9,10 @@ substitutions:
 # Enable Home Assistant API
 api:
 
-ota:  # Add password as desired
+ota:  # Add encryption as desired
   platform: esphome
-  # password:
+  # encryption:
+    # key:
 
 wifi:
   min_auth_mode: WPA2
