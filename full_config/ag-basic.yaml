@@ -521,7 +521,7 @@ interval:
 http_request:
   timeout: 1s
   verify_ssl: false
-  useragent: ESPHome/2026.5.1 (https://esphome.io)
+  useragent: ESPHome/2026.5.3 (https://esphome.io)
   follow_redirects: true
   redirect_limit: 3
   esp8266_disable_ssl_support: false

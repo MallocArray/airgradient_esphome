@@ -545,9 +545,9 @@ binary_sensor:
         then:
           - logger.log:
               format: Toggling display between C and F
-              tag: main
-              args: []
               level: DEBUG
+              args: []
+              tag: main
           - switch.toggle:
               id: display_in_f
         invalid_cooldown: 1s
@@ -560,9 +560,9 @@ binary_sensor:
         then:
           - logger.log:
               format: Starting manual CO2 calibration
-              tag: main
-              args: []
               level: DEBUG
+              args: []
+              tag: main
           - senseair.background_calibration:
               id: senseair_co2
           - delay: 70s
@@ -635,8 +635,11 @@ display:
         then:
           - if:
               condition:
-                binary_sensor.is_on:
-                  id: any_non_blank_page_enabled
+                and:
+                  - switch.is_off:
+                      id: display_blank_page
+                  - binary_sensor.is_on:
+                      id: any_non_blank_page_enabled
               then:
                 - display.page.show_next:
                     id: oled_display
@@ -748,7 +751,7 @@ number:
 http_request:
   timeout: 1s
   verify_ssl: false
-  useragent: ESPHome/2026.5.1 (https://esphome.io)
+  useragent: ESPHome/2026.5.3 (https://esphome.io)
   follow_redirects: true
   redirect_limit: 3
   esp8266_disable_ssl_support: false
