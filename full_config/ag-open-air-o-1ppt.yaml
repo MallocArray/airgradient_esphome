@@ -720,7 +720,7 @@ switch:
 http_request:
   verify_ssl: false
   watchdog_timeout: 30s
-  useragent: ESPHome/2026.5.1 (https://esphome.io)
+  useragent: ESPHome/2026.5.3 (https://esphome.io)
   follow_redirects: true
   redirect_limit: 3
   timeout: 4500ms
